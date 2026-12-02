@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02 12:10 EST",
+ "as_of": "2026-12-02 13:04 EST",
  "week": 13,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -54,16 +54,16 @@
     "pts": 0.0,
     "rec": "5-7-0",
     "rank": 9,
-    "win_prob": 0.63
+    "win_prob": 0.61
    },
    "b": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 119.95,
+    "proj": 121.93,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 5,
-    "win_prob": 0.37
+    "win_prob": 0.39
    },
    "status": "in_progress"
   },
@@ -190,7 +190,7 @@
    "streak": "L-5",
    "faab": 52,
    "waiver": 6,
-   "moves": 24
+   "moves": 25
   },
   {
    "rank": 6,
@@ -277,5 +277,5 @@
    "moves": 22
   }
  ],
- "standings_as_of": "2026-12-02 12:10 EST"
+ "standings_as_of": "2026-12-02 13:04 EST"
 }
