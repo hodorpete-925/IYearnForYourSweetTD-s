@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02 13:04 EST",
+ "as_of": "2026-12-02 13:10 EST",
  "week": 13,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -277,5 +277,5 @@
    "moves": 22
   }
  ],
- "standings_as_of": "2026-12-02 13:04 EST"
+ "standings_as_of": "2026-12-02 13:10 EST"
 }
