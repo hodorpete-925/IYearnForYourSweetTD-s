@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02 10:10 EST",
+ "as_of": "2026-12-02 11:04 EST",
  "week": 13,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,20 +8,20 @@
    "a": {
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
-    "proj": 123.04,
+    "proj": 122.81,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 7,
-    "win_prob": 0.24
+    "win_prob": 0.23
    },
    "b": {
     "tid": 7,
     "team": "Mean Mug-ging",
-    "proj": 159.45,
+    "proj": 159.32,
     "pts": 0.0,
     "rec": "10-2-0",
     "rank": 1,
-    "win_prob": 0.76
+    "win_prob": 0.77
    },
    "status": "in_progress"
   },
@@ -29,7 +29,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 148.04,
+    "proj": 148.15,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 4,
@@ -38,7 +38,7 @@
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 163.63,
+    "proj": 163.16,
     "pts": 0.0,
     "rec": "9-3-0",
     "rank": 2,
@@ -50,7 +50,7 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 134.71,
+    "proj": 134.01,
     "pts": 0.0,
     "rec": "5-7-0",
     "rank": 9,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 120.49,
+    "proj": 119.96,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 5,
@@ -71,7 +71,7 @@
    "a": {
     "tid": 4,
     "team": "Kowboy Hippie",
-    "proj": 134.6,
+    "proj": 133.59,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 6,
@@ -80,7 +80,7 @@
    "b": {
     "tid": 8,
     "team": "Mr. McGibblets",
-    "proj": 123.21,
+    "proj": 122.75,
     "pts": 0.0,
     "rec": "9-3-0",
     "rank": 3,
@@ -92,20 +92,20 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 133.13,
+    "proj": 132.89,
     "pts": 0.0,
     "rec": "4-8-0",
     "rank": 11,
-    "win_prob": 0.47
+    "win_prob": 0.48
    },
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 135.95,
+    "proj": 135.54,
     "pts": 0.0,
     "rec": "5-7-0",
     "rank": 8,
-    "win_prob": 0.53
+    "win_prob": 0.52
    },
    "status": "in_progress"
   },
@@ -113,20 +113,20 @@
    "a": {
     "tid": 9,
     "team": "Alice in First Down Chains",
-    "proj": 139.29,
+    "proj": 138.76,
     "pts": 0.0,
     "rec": "5-7-0",
     "rank": 10,
-    "win_prob": 0.76
+    "win_prob": 0.75
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 110.59,
+    "proj": 110.98,
     "pts": 0.0,
     "rec": "1-11-0",
     "rank": 12,
-    "win_prob": 0.24
+    "win_prob": 0.25
    },
    "status": "in_progress"
   }
@@ -277,5 +277,5 @@
    "moves": 22
   }
  ],
- "standings_as_of": "2026-12-02 10:10 EST"
+ "standings_as_of": "2026-12-02 11:04 EST"
 }
