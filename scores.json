@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02 19:04 EST",
+ "as_of": "2026-12-02 20:04 EST",
  "week": 13,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,7 +8,7 @@
    "a": {
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
-    "proj": 123.29,
+    "proj": 122.89,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 7,
@@ -17,7 +17,7 @@
    "b": {
     "tid": 7,
     "team": "Mean Mug-ging",
-    "proj": 160.2,
+    "proj": 159.87,
     "pts": 0.0,
     "rec": "10-2-0",
     "rank": 1,
@@ -29,7 +29,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 147.73,
+    "proj": 147.62,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 4,
@@ -38,7 +38,7 @@
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 162.97,
+    "proj": 162.62,
     "pts": 0.0,
     "rec": "9-3-0",
     "rank": 2,
@@ -50,7 +50,7 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 134.23,
+    "proj": 134.26,
     "pts": 0.0,
     "rec": "5-7-0",
     "rank": 9,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 119.85,
+    "proj": 119.74,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 5,
@@ -71,7 +71,7 @@
    "a": {
     "tid": 4,
     "team": "Kowboy Hippie",
-    "proj": 133.07,
+    "proj": 132.38,
     "pts": 0.0,
     "rec": "6-6-0",
     "rank": 6,
@@ -80,7 +80,7 @@
    "b": {
     "tid": 8,
     "team": "Mr. McGibblets",
-    "proj": 116.59,
+    "proj": 116.55,
     "pts": 0.0,
     "rec": "9-3-0",
     "rank": 3,
@@ -92,7 +92,7 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 128.53,
+    "proj": 128.65,
     "pts": 0.0,
     "rec": "4-8-0",
     "rank": 11,
@@ -101,7 +101,7 @@
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 136.66,
+    "proj": 136.13,
     "pts": 0.0,
     "rec": "5-7-0",
     "rank": 8,
@@ -113,7 +113,7 @@
    "a": {
     "tid": 9,
     "team": "Alice in First Down Chains",
-    "proj": 139.4,
+    "proj": 139.37,
     "pts": 0.0,
     "rec": "5-7-0",
     "rank": 10,
@@ -122,7 +122,7 @@
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 109.15,
+    "proj": 109.36,
     "pts": 0.0,
     "rec": "1-11-0",
     "rank": 12,
@@ -277,5 +277,5 @@
    "moves": 22
   }
  ],
- "standings_as_of": "2026-12-02 19:04 EST"
+ "standings_as_of": "2026-12-02 20:04 EST"
 }
