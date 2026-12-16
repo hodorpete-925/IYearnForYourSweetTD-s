@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16 13:44 EST",
+ "as_of": "2026-12-16 14:44 EST",
  "week": 15,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,7 +8,7 @@
    "a": {
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
-    "proj": 133.0,
+    "proj": 132.79,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 9,
@@ -17,7 +17,7 @@
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 116.77,
+    "proj": 116.6,
     "pts": 0.0,
     "rec": "2-12-0",
     "rank": 12,
@@ -29,7 +29,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 158.45,
+    "proj": 157.57,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
@@ -38,7 +38,7 @@
    "b": {
     "tid": 8,
     "team": "Mr. McGibblets",
-    "proj": 145.31,
+    "proj": 145.25,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 3,
@@ -50,7 +50,7 @@
    "a": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 147.73,
+    "proj": 147.85,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 131.16,
+    "proj": 131.06,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 5,
@@ -71,7 +71,7 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 143.52,
+    "proj": 143.69,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 11,
@@ -80,7 +80,7 @@
    "b": {
     "tid": 9,
     "team": "Alice in First Down Chains",
-    "proj": 140.09,
+    "proj": 139.97,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 10,
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-16 13:44 EST"
+ "standings_as_of": "2026-12-16 14:44 EST"
 }
