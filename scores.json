@@ -1,27 +1,27 @@
 {
- "as_of": "2026-12-11 06:00 EST",
- "week": 14,
- "status": "in_progress",
+ "as_of": "2026-12-16 10:45 EST",
+ "week": 15,
+ "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
  "matchups": [
   {
    "a": {
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
-    "proj": 133.4,
+    "proj": 131.84,
     "pts": 0.0,
-    "rec": "6-7-0",
-    "rank": 8,
-    "win_prob": 0.46
+    "rec": "6-8-0",
+    "rank": 9,
+    "win_prob": 0.65
    },
    "b": {
-    "tid": 5,
-    "team": "High Priest Gabagool 🤌🏻",
-    "proj": 137.78,
-    "pts": 29.7,
-    "rec": "7-6-0",
-    "rank": 4,
-    "win_prob": 0.54
+    "tid": 12,
+    "team": "The Worst Team in the League",
+    "proj": 116.67,
+    "pts": 0.0,
+    "rec": "2-12-0",
+    "rank": 12,
+    "win_prob": 0.35
    },
    "status": "in_progress"
   },
@@ -29,62 +29,41 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 139.75,
+    "proj": 151.51,
     "pts": 0.0,
-    "rec": "6-7-0",
+    "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.53
+    "win_prob": 0.55
    },
    "b": {
     "tid": 8,
     "team": "Mr. McGibblets",
-    "proj": 136.45,
+    "proj": 144.87,
     "pts": 0.0,
-    "rec": "10-3-0",
+    "rec": "10-4-0",
     "rank": 3,
-    "win_prob": 0.47
+    "win_prob": 0.45
    },
    "status": "in_progress"
   },
   {
    "a": {
-    "tid": 3,
-    "team": "Dreorge Bledsoe",
-    "proj": 128.59,
+    "tid": 5,
+    "team": "High Priest Gabagool 🤌🏻",
+    "proj": 147.69,
     "pts": 0.0,
-    "rec": "5-8-0",
-    "rank": 9,
-    "win_prob": 0.29
+    "rec": "8-6-0",
+    "rank": 4,
+    "win_prob": 0.5
    },
    "b": {
-    "tid": 11,
-    "team": "CeeDeez nuts",
-    "proj": 156.33,
+    "tid": 10,
+    "team": "Bucky Begins",
+    "proj": 148.16,
     "pts": 0.0,
-    "rec": "10-3-0",
-    "rank": 2,
-    "win_prob": 0.71
-   },
-   "status": "in_progress"
-  },
-  {
-   "a": {
-    "tid": 4,
-    "team": "Kowboy Hippie",
-    "proj": 138.6,
-    "pts": 6.7,
-    "rec": "6-7-0",
-    "rank": 7,
-    "win_prob": 0.54
-   },
-   "b": {
-    "tid": 9,
-    "team": "Alice in First Down Chains",
-    "proj": 140.56,
-    "pts": 11.3,
-    "rec": "5-8-0",
-    "rank": 10,
-    "win_prob": 0.46
+    "rec": "7-7-0",
+    "rank": 5,
+    "win_prob": 0.5
    },
    "status": "in_progress"
   },
@@ -92,41 +71,20 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 111.58,
-    "pts": 8.0,
-    "rec": "4-9-0",
-    "rank": 11,
-    "win_prob": 0.51
-   },
-   "b": {
-    "tid": 12,
-    "team": "The Worst Team in the League",
-    "proj": 125.65,
-    "pts": 12.74,
-    "rec": "2-11-0",
-    "rank": 12,
-    "win_prob": 0.49
-   },
-   "status": "in_progress"
-  },
-  {
-   "a": {
-    "tid": 7,
-    "team": "Mean Mug-ging",
-    "proj": 130.87,
-    "pts": 16.0,
-    "rec": "11-2-0",
-    "rank": 1,
-    "win_prob": 0.5
-   },
-   "b": {
-    "tid": 10,
-    "team": "Bucky Begins",
-    "proj": 134.94,
+    "proj": 142.07,
     "pts": 0.0,
-    "rec": "6-7-0",
-    "rank": 5,
-    "win_prob": 0.5
+    "rec": "5-9-0",
+    "rank": 11,
+    "win_prob": 0.52
+   },
+   "b": {
+    "tid": 9,
+    "team": "Alice in First Down Chains",
+    "proj": 139.6,
+    "pts": 0.0,
+    "rec": "5-9-0",
+    "rank": 10,
+    "win_prob": 0.48
    },
    "status": "in_progress"
   }
@@ -136,146 +94,146 @@
    "rank": 1,
    "tid": 7,
    "team": "Mean Mug-ging",
-   "rec": "11-2-0",
-   "pf": 2210.4,
-   "pa": 1750.62,
-   "streak": "W-4",
+   "rec": "11-3-0",
+   "pf": 2360.72,
+   "pa": 1906.94,
+   "streak": "L-1",
    "faab": 17,
-   "waiver": 10,
+   "waiver": 12,
    "moves": 31
   },
   {
    "rank": 2,
    "tid": 11,
    "team": "CeeDeez nuts",
-   "rec": "10-3-0",
-   "pf": 2103.12,
-   "pa": 1684.8,
-   "streak": "W-5",
+   "rec": "10-4-0",
+   "pf": 2254.74,
+   "pa": 1875.32,
+   "streak": "L-1",
    "faab": 10,
-   "waiver": 9,
-   "moves": 24
+   "waiver": 11,
+   "moves": 25
   },
   {
    "rank": 3,
    "tid": 8,
    "team": "Mr. McGibblets",
-   "rec": "10-3-0",
-   "pf": 1843.9,
-   "pa": 1856.38,
-   "streak": "W-1",
+   "rec": "10-4-0",
+   "pf": 1993.92,
+   "pa": 2010.12,
+   "streak": "L-1",
    "faab": 0,
-   "waiver": 8,
+   "waiver": 10,
    "moves": 11
   },
   {
    "rank": 4,
    "tid": 5,
    "team": "High Priest Gabagool 🤌🏻",
-   "rec": "7-6-0",
-   "pf": 1761.52,
-   "pa": 1782.44,
-   "streak": "W-1",
-   "faab": 52,
-   "waiver": 7,
-   "moves": 25
+   "rec": "8-6-0",
+   "pf": 1936.94,
+   "pa": 1900.58,
+   "streak": "W-2",
+   "faab": 39,
+   "waiver": 9,
+   "moves": 27
   },
   {
    "rank": 5,
    "tid": 10,
    "team": "Bucky Begins",
-   "rec": "6-7-0",
-   "pf": 1853.1,
-   "pa": 1755.68,
-   "streak": "W-4",
-   "faab": 34,
-   "waiver": 6,
-   "moves": 45
+   "rec": "7-7-0",
+   "pf": 2009.42,
+   "pa": 1906.0,
+   "streak": "W-5",
+   "faab": 33,
+   "waiver": 8,
+   "moves": 46
   },
   {
    "rank": 6,
    "tid": 2,
    "team": "Briguy’s Strange Boutte",
-   "rec": "6-7-0",
-   "pf": 1847.1,
-   "pa": 1856.82,
-   "streak": "L-1",
-   "faab": 2,
-   "waiver": 5,
-   "moves": 58
+   "rec": "7-7-0",
+   "pf": 2000.84,
+   "pa": 2006.84,
+   "streak": "W-1",
+   "faab": 0,
+   "waiver": 7,
+   "moves": 67
   },
   {
    "rank": 7,
    "tid": 4,
    "team": "Kowboy Hippie",
-   "rec": "6-7-0",
-   "pf": 1694.58,
-   "pa": 1795.72,
-   "streak": "L-1",
+   "rec": "7-7-0",
+   "pf": 1841.34,
+   "pa": 1906.98,
+   "streak": "W-1",
    "faab": 0,
-   "waiver": 4,
-   "moves": 37
+   "waiver": 6,
+   "moves": 40
   },
   {
    "rank": 8,
-   "tid": 1,
-   "team": "Nightman Cometh For UR Blanket",
-   "rec": "6-7-0",
-   "pf": 1614.94,
-   "pa": 1737.54,
-   "streak": "L-1",
-   "faab": 0,
-   "waiver": 12,
-   "moves": 42
+   "tid": 3,
+   "team": "Dreorge Bledsoe",
+   "rec": "6-8-0",
+   "pf": 1957.92,
+   "pa": 1971.14,
+   "streak": "W-1",
+   "faab": 24,
+   "waiver": 5,
+   "moves": 25
   },
   {
    "rank": 9,
-   "tid": 3,
-   "team": "Dreorge Bledsoe",
-   "rec": "5-8-0",
-   "pf": 1767.4,
-   "pa": 1819.52,
+   "tid": 1,
+   "team": "Nightman Cometh For UR Blanket",
+   "rec": "6-8-0",
+   "pf": 1733.08,
+   "pa": 1912.96,
    "streak": "L-2",
-   "faab": 24,
-   "waiver": 3,
-   "moves": 25
+   "faab": 0,
+   "waiver": 4,
+   "moves": 42
   },
   {
    "rank": 10,
    "tid": 9,
    "team": "Alice in First Down Chains",
-   "rec": "5-8-0",
-   "pf": 1751.26,
-   "pa": 1757.26,
-   "streak": "L-2",
+   "rec": "5-9-0",
+   "pf": 1862.52,
+   "pa": 1904.02,
+   "streak": "L-3",
    "faab": 0,
-   "waiver": 11,
-   "moves": 49
+   "waiver": 3,
+   "moves": 52
   },
   {
    "rank": 11,
    "tid": 6,
    "team": "ROOTIN' TUTEN' COWBOY",
-   "rec": "4-9-0",
-   "pf": 1525.02,
-   "pa": 1820.92,
-   "streak": "L-5",
-   "faab": 26,
+   "rec": "5-9-0",
+   "pf": 1700.34,
+   "pa": 1930.22,
+   "streak": "W-1",
+   "faab": 24,
    "waiver": 2,
-   "moves": 24
+   "moves": 27
   },
   {
    "rank": 12,
    "tid": 12,
    "team": "The Worst Team in the League",
-   "rec": "2-11-0",
-   "pf": 1368.98,
-   "pa": 1723.62,
-   "streak": "W-1",
+   "rec": "2-12-0",
+   "pf": 1478.28,
+   "pa": 1898.94,
+   "streak": "L-1",
    "faab": 1,
    "waiver": 1,
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-11 06:00 EST"
+ "standings_as_of": "2026-12-16 10:45 EST"
 }
