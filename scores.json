@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16 14:44 EST",
+ "as_of": "2026-12-16 15:44 EST",
  "week": 15,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -29,7 +29,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 157.57,
+    "proj": 157.56,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
@@ -50,7 +50,7 @@
    "a": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 147.85,
+    "proj": 147.87,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 131.06,
+    "proj": 131.07,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 5,
@@ -71,7 +71,7 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 143.69,
+    "proj": 143.68,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 11,
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-16 14:44 EST"
+ "standings_as_of": "2026-12-16 15:44 EST"
 }
