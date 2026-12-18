@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17 21:00 EST",
+ "as_of": "2026-12-17 22:00 EST",
  "week": 15,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,20 +8,20 @@
    "a": {
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
-    "proj": 132.05,
-    "pts": 1.7,
+    "proj": 126.44,
+    "pts": 2.1,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.66
+    "win_prob": 0.61
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 117.69,
+    "proj": 117.71,
     "pts": 0.0,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.34
+    "win_prob": 0.39
    },
    "status": "in_progress"
   },
@@ -29,8 +29,8 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 148.51,
-    "pts": 0.9,
+    "proj": 148.33,
+    "pts": 4.7,
     "rec": "7-7-0",
     "rank": 6,
     "win_prob": 0.47
@@ -38,8 +38,8 @@
    "b": {
     "tid": 8,
     "team": "Mr. McGibblets",
-    "proj": 145.96,
-    "pts": 11.76,
+    "proj": 146.09,
+    "pts": 18.48,
     "rec": "10-4-0",
     "rank": 3,
     "win_prob": 0.53
@@ -50,7 +50,7 @@
    "a": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 147.4,
+    "proj": 147.28,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 138.59,
+    "proj": 138.64,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 5,
@@ -71,20 +71,20 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 143.66,
+    "proj": 143.48,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.57
+    "win_prob": 0.54
    },
    "b": {
     "tid": 9,
     "team": "Alice in First Down Chains",
-    "proj": 139.0,
-    "pts": 6.5,
+    "proj": 139.08,
+    "pts": 10.5,
     "rec": "5-9-0",
     "rank": 10,
-    "win_prob": 0.43
+    "win_prob": 0.46
    },
    "status": "in_progress"
   }
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-17 21:00 EST"
+ "standings_as_of": "2026-12-17 22:00 EST"
 }
