@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20 17:00 EST",
+ "as_of": "2026-12-20 18:00 EST",
  "week": 15,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -9,19 +9,19 @@
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
     "proj": 113.65,
-    "pts": 61.1,
+    "pts": 79.74,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.01
+    "win_prob": 0.04
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 125.32,
-    "pts": 65.16,
+    "proj": 125.48,
+    "pts": 74.5,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.99
+    "win_prob": 0.96
    },
    "status": "in_progress"
   },
@@ -29,20 +29,20 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 154.4,
-    "pts": 67.5,
+    "proj": 154.45,
+    "pts": 88.12,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.59
+    "win_prob": 0.75
    },
    "b": {
     "tid": 8,
     "team": "Mr. McGibblets",
     "proj": 146.68,
-    "pts": 114.26,
+    "pts": 116.94,
     "rec": "10-4-0",
     "rank": 3,
-    "win_prob": 0.41
+    "win_prob": 0.25
    },
    "status": "in_progress"
   },
@@ -50,20 +50,20 @@
    "a": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 147.86,
-    "pts": 116.56,
+    "proj": 147.94,
+    "pts": 118.36,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.87
+    "win_prob": 0.85
    },
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 140.77,
-    "pts": 90.48,
+    "proj": 140.85,
+    "pts": 95.74,
     "rec": "7-7-0",
     "rank": 5,
-    "win_prob": 0.13
+    "win_prob": 0.15
    },
    "status": "in_progress"
   },
@@ -71,20 +71,20 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 146.17,
-    "pts": 86.38,
+    "proj": 146.18,
+    "pts": 93.88,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.54
+    "win_prob": 0.57
    },
    "b": {
     "tid": 9,
     "team": "Alice in First Down Chains",
-    "proj": 138.87,
+    "proj": 138.93,
     "pts": 80.56,
     "rec": "5-9-0",
     "rank": 10,
-    "win_prob": 0.46
+    "win_prob": 0.43
    },
    "status": "in_progress"
   }
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-20 17:00 EST"
+ "standings_as_of": "2026-12-20 18:00 EST"
 }
