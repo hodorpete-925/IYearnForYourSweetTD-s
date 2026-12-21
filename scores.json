@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20 23:00 EST",
+ "as_of": "2026-12-21 00:00 EST",
  "week": 15,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -12,16 +12,16 @@
     "pts": 92.16,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.01
+    "win_prob": null
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
     "proj": 125.59,
-    "pts": 121.86,
+    "pts": 127.92,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.99
+    "win_prob": 1.0
    },
    "status": "in_progress"
   },
@@ -51,10 +51,10 @@
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
     "proj": 147.99,
-    "pts": 144.56,
+    "pts": 146.36,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.98
+    "win_prob": 0.99
    },
    "b": {
     "tid": 10,
@@ -63,7 +63,7 @@
     "pts": 119.78,
     "rec": "7-7-0",
     "rank": 5,
-    "win_prob": 0.02
+    "win_prob": 0.01
    },
    "status": "in_progress"
   },
@@ -72,10 +72,10 @@
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
     "proj": 147.51,
-    "pts": 124.98,
+    "pts": 126.38,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.73
+    "win_prob": 0.74
    },
    "b": {
     "tid": 9,
@@ -84,7 +84,7 @@
     "pts": 80.56,
     "rec": "5-9-0",
     "rank": 10,
-    "win_prob": 0.27
+    "win_prob": 0.26
    },
    "status": "in_progress"
   }
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-20 23:00 EST"
+ "standings_as_of": "2026-12-21 00:00 EST"
 }
