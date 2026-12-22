@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21 21:00 EST",
+ "as_of": "2026-12-21 22:00 EST",
  "week": 15,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -30,10 +30,10 @@
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
     "proj": 145.97,
-    "pts": 122.32,
+    "pts": 131.82,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.49
+    "win_prob": 0.66
    },
    "b": {
     "tid": 8,
@@ -42,7 +42,7 @@
     "pts": 136.28,
     "rec": "10-4-0",
     "rank": 3,
-    "win_prob": 0.51
+    "win_prob": 0.34
    },
    "status": "in_progress"
   },
@@ -51,7 +51,7 @@
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
     "proj": 147.68,
-    "pts": 149.26,
+    "pts": 151.66,
     "rec": "8-6-0",
     "rank": 4,
     "win_prob": 0.99
@@ -60,7 +60,7 @@
     "tid": 10,
     "team": "Bucky Begins",
     "proj": 140.81,
-    "pts": 119.78,
+    "pts": 120.88,
     "rec": "7-7-0",
     "rank": 5,
     "win_prob": 0.01
@@ -72,19 +72,19 @@
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
     "proj": 137.02,
-    "pts": 132.88,
+    "pts": 136.38,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.85
+    "win_prob": 0.94
    },
    "b": {
     "tid": 9,
     "team": "Alice in First Down Chains",
     "proj": 126.02,
-    "pts": 86.52,
+    "pts": 95.54,
     "rec": "5-9-0",
     "rank": 10,
-    "win_prob": 0.15
+    "win_prob": 0.06
    },
    "status": "in_progress"
   }
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-21 21:00 EST"
+ "standings_as_of": "2026-12-21 22:00 EST"
 }
