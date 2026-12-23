@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22 06:00 EST",
+ "as_of": "2026-12-23 06:00 EST",
  "week": 16,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,20 +8,20 @@
    "a": {
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
-    "proj": 115.38,
+    "proj": 137.74,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.48
+    "win_prob": 0.76
    },
    "b": {
     "tid": 9,
     "team": "Alice in First Down Chains",
-    "proj": 118.04,
+    "proj": 106.62,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 10,
-    "win_prob": 0.52
+    "win_prob": 0.24
    },
    "status": "in_progress"
   },
@@ -29,20 +29,20 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 118.4,
+    "proj": 135.08,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.16
+    "win_prob": 0.29
    },
    "b": {
     "tid": 7,
     "team": "Mean Mug-ging",
-    "proj": 170.47,
+    "proj": 165.83,
     "pts": 0.0,
     "rec": "11-3-0",
     "rank": 1,
-    "win_prob": 0.84
+    "win_prob": 0.71
    },
    "status": "in_progress"
   },
@@ -50,20 +50,20 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 137.69,
+    "proj": 148.49,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 8,
-    "win_prob": 0.6
+    "win_prob": 0.71
    },
    "b": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 126.16,
+    "proj": 123.46,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.4
+    "win_prob": 0.29
    },
    "status": "in_progress"
   },
@@ -71,20 +71,20 @@
    "a": {
     "tid": 4,
     "team": "Kowboy Hippie",
-    "proj": 132.97,
+    "proj": 144.73,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 7,
-    "win_prob": 0.59
+    "win_prob": 0.65
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 123.47,
+    "proj": 127.57,
     "pts": 0.0,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.41
+    "win_prob": 0.35
    },
    "status": "in_progress"
   },
@@ -92,20 +92,20 @@
    "a": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 139.1,
+    "proj": 137.57,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.41
+    "win_prob": 0.35
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 150.97,
+    "proj": 157.56,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.59
+    "win_prob": 0.65
    },
    "status": "in_progress"
   },
@@ -113,20 +113,20 @@
    "a": {
     "tid": 8,
     "team": "Mr. McGibblets",
-    "proj": 131.88,
+    "proj": 139.07,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 3,
-    "win_prob": 0.52
+    "win_prob": 0.63
    },
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 130.14,
+    "proj": 124.58,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 5,
-    "win_prob": 0.48
+    "win_prob": 0.37
    },
    "status": "in_progress"
   }
@@ -140,9 +140,9 @@
    "pf": 2360.72,
    "pa": 1906.94,
    "streak": "L-1",
-   "faab": 17,
-   "waiver": 12,
-   "moves": 31
+   "faab": 14,
+   "waiver": 11,
+   "moves": 32
   },
   {
    "rank": 2,
@@ -153,7 +153,7 @@
    "pa": 1875.32,
    "streak": "L-1",
    "faab": 10,
-   "waiver": 11,
+   "waiver": 10,
    "moves": 25
   },
   {
@@ -165,8 +165,8 @@
    "pa": 2010.12,
    "streak": "L-1",
    "faab": 0,
-   "waiver": 10,
-   "moves": 11
+   "waiver": 9,
+   "moves": 12
   },
   {
    "rank": 4,
@@ -177,7 +177,7 @@
    "pa": 1900.58,
    "streak": "W-2",
    "faab": 39,
-   "waiver": 9,
+   "waiver": 8,
    "moves": 27
   },
   {
@@ -189,7 +189,7 @@
    "pa": 1906.0,
    "streak": "W-5",
    "faab": 32,
-   "waiver": 8,
+   "waiver": 7,
    "moves": 47
   },
   {
@@ -201,8 +201,8 @@
    "pa": 2006.84,
    "streak": "W-1",
    "faab": 0,
-   "waiver": 7,
-   "moves": 69
+   "waiver": 6,
+   "moves": 73
   },
   {
    "rank": 7,
@@ -213,8 +213,8 @@
    "pa": 1906.98,
    "streak": "W-1",
    "faab": 0,
-   "waiver": 6,
-   "moves": 41
+   "waiver": 12,
+   "moves": 42
   },
   {
    "rank": 8,
@@ -250,7 +250,7 @@
    "streak": "L-3",
    "faab": 0,
    "waiver": 3,
-   "moves": 53
+   "moves": 57
   },
   {
    "rank": 11,
@@ -260,9 +260,9 @@
    "pf": 1700.34,
    "pa": 1930.22,
    "streak": "W-1",
-   "faab": 24,
+   "faab": 23,
    "waiver": 2,
-   "moves": 27
+   "moves": 28
   },
   {
    "rank": 12,
@@ -277,5 +277,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-22 06:00 EST"
+ "standings_as_of": "2026-12-23 06:00 EST"
 }
