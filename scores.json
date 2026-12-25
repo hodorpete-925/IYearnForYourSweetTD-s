@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24 22:00 EST",
+ "as_of": "2026-12-24 23:00 EST",
  "week": 16,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -12,16 +12,16 @@
     "pts": 2.8,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.75
+    "win_prob": 0.72
    },
    "b": {
     "tid": 9,
     "team": "Alice in First Down Chains",
-    "proj": 105.67,
+    "proj": 105.61,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 10,
-    "win_prob": 0.25
+    "win_prob": 0.28
    },
    "status": "in_progress"
   },
@@ -29,7 +29,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 158.95,
+    "proj": 158.92,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
@@ -50,7 +50,7 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 149.39,
+    "proj": 149.42,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 8,
@@ -75,16 +75,16 @@
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 7,
-    "win_prob": 0.65
+    "win_prob": 0.63
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
     "proj": 127.48,
-    "pts": 8.0,
+    "pts": 9.5,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.35
+    "win_prob": 0.37
    },
    "status": "in_progress"
   },
@@ -92,20 +92,20 @@
    "a": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 139.78,
+    "proj": 139.74,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.41
+    "win_prob": 0.5
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 157.42,
-    "pts": 11.1,
+    "proj": 157.41,
+    "pts": 11.3,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.59
+    "win_prob": 0.5
    },
    "status": "in_progress"
   },
@@ -113,20 +113,20 @@
    "a": {
     "tid": 8,
     "team": "Mr. McGibblets",
-    "proj": 139.87,
+    "proj": 139.9,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 3,
-    "win_prob": 0.63
+    "win_prob": 0.66
    },
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 125.64,
+    "proj": 125.6,
     "pts": 5.2,
     "rec": "7-7-0",
     "rank": 5,
-    "win_prob": 0.37
+    "win_prob": 0.34
    },
    "status": "in_progress"
   }
@@ -277,5 +277,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-24 22:00 EST"
+ "standings_as_of": "2026-12-24 23:00 EST"
 }
