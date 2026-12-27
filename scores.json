@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27 17:00 EST",
+ "as_of": "2026-12-27 18:00 EST",
  "week": 16,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -9,7 +9,7 @@
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
     "proj": 136.89,
-    "pts": 111.78,
+    "pts": 114.4,
     "rec": "6-8-0",
     "rank": 9,
     "win_prob": 0.99
@@ -18,7 +18,7 @@
     "tid": 9,
     "team": "Alice in First Down Chains",
     "proj": 118.15,
-    "pts": 33.86,
+    "pts": 45.34,
     "rec": "5-9-0",
     "rank": 10,
     "win_prob": 0.01
@@ -30,19 +30,19 @@
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
     "proj": 152.4,
-    "pts": 71.7,
+    "pts": 80.8,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.27
+    "win_prob": 0.2
    },
    "b": {
     "tid": 7,
     "team": "Mean Mug-ging",
     "proj": 176.69,
-    "pts": 125.48,
+    "pts": 137.78,
     "rec": "11-3-0",
     "rank": 1,
-    "win_prob": 0.73
+    "win_prob": 0.8
    },
    "status": "in_progress"
   },
@@ -54,7 +54,7 @@
     "pts": 132.06,
     "rec": "6-8-0",
     "rank": 8,
-    "win_prob": 0.84
+    "win_prob": 0.82
    },
    "b": {
     "tid": 6,
@@ -63,7 +63,7 @@
     "pts": 92.58,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.16
+    "win_prob": 0.18
    },
    "status": "in_progress"
   },
@@ -75,7 +75,7 @@
     "pts": 120.64,
     "rec": "7-7-0",
     "rank": 7,
-    "win_prob": 0.97
+    "win_prob": 0.96
    },
    "b": {
     "tid": 12,
@@ -84,7 +84,7 @@
     "pts": 102.98,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.03
+    "win_prob": 0.04
    },
    "status": "in_progress"
   },
@@ -93,19 +93,19 @@
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
     "proj": 139.97,
-    "pts": 87.94,
+    "pts": 97.24,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.21
+    "win_prob": 0.25
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
     "proj": 158.87,
-    "pts": 95.38,
+    "pts": 95.68,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.79
+    "win_prob": 0.75
    },
    "status": "in_progress"
   },
@@ -114,19 +114,19 @@
     "tid": 8,
     "team": "Mr. McGibblets",
     "proj": 137.72,
-    "pts": 67.12,
+    "pts": 67.94,
     "rec": "10-4-0",
     "rank": 3,
-    "win_prob": 0.19
+    "win_prob": 0.08
    },
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
     "proj": 132.61,
-    "pts": 83.7,
+    "pts": 87.2,
     "rec": "7-7-0",
     "rank": 5,
-    "win_prob": 0.81
+    "win_prob": 0.92
    },
    "status": "in_progress"
   }
@@ -277,5 +277,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-27 17:00 EST"
+ "standings_as_of": "2026-12-27 18:00 EST"
 }
