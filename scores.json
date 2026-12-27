@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27 12:00 EST",
+ "as_of": "2026-12-27 13:00 EST",
  "week": 16,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,20 +8,20 @@
    "a": {
     "tid": 1,
     "team": "Nightman Cometh For UR Blanket",
-    "proj": 134.47,
+    "proj": 136.56,
     "pts": 41.3,
     "rec": "6-8-0",
     "rank": 9,
-    "win_prob": 0.75
+    "win_prob": 0.77
    },
    "b": {
     "tid": 9,
     "team": "Alice in First Down Chains",
-    "proj": 118.24,
+    "proj": 118.13,
     "pts": 16.66,
     "rec": "5-9-0",
     "rank": 10,
-    "win_prob": 0.25
+    "win_prob": 0.23
    },
    "status": "in_progress"
   },
@@ -29,7 +29,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 152.0,
+    "proj": 152.04,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
@@ -38,7 +38,7 @@
    "b": {
     "tid": 7,
     "team": "Mean Mug-ging",
-    "proj": 176.32,
+    "proj": 176.51,
     "pts": 103.78,
     "rec": "11-3-0",
     "rank": 1,
@@ -50,7 +50,7 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 146.52,
+    "proj": 147.33,
     "pts": 52.94,
     "rec": "6-8-0",
     "rank": 8,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 133.08,
+    "proj": 133.07,
     "pts": 30.6,
     "rec": "5-9-0",
     "rank": 11,
@@ -71,20 +71,20 @@
    "a": {
     "tid": 4,
     "team": "Kowboy Hippie",
-    "proj": 148.73,
+    "proj": 148.68,
     "pts": 68.14,
     "rec": "7-7-0",
     "rank": 7,
-    "win_prob": 0.73
+    "win_prob": 0.72
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 128.1,
+    "proj": 128.81,
     "pts": 80.98,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.27
+    "win_prob": 0.28
    },
    "status": "in_progress"
   },
@@ -92,7 +92,7 @@
    "a": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 139.62,
+    "proj": 139.84,
     "pts": 49.5,
     "rec": "8-6-0",
     "rank": 4,
@@ -101,7 +101,7 @@
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 158.63,
+    "proj": 158.81,
     "pts": 82.28,
     "rec": "10-4-0",
     "rank": 2,
@@ -113,7 +113,7 @@
    "a": {
     "tid": 8,
     "team": "Mr. McGibblets",
-    "proj": 137.42,
+    "proj": 137.76,
     "pts": 11.9,
     "rec": "10-4-0",
     "rank": 3,
@@ -122,7 +122,7 @@
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 132.58,
+    "proj": 132.56,
     "pts": 69.7,
     "rec": "7-7-0",
     "rank": 5,
@@ -277,5 +277,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-27 12:00 EST"
+ "standings_as_of": "2026-12-27 13:00 EST"
 }
