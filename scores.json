@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28 06:00 EST",
+ "as_of": "2026-12-28 20:00 EST",
  "week": 16,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -29,7 +29,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 153.55,
+    "proj": 153.95,
     "pts": 122.38,
     "rec": "7-7-0",
     "rank": 6,
@@ -38,7 +38,7 @@
    "b": {
     "tid": 7,
     "team": "Mean Mug-ging",
-    "proj": 176.83,
+    "proj": 176.55,
     "pts": 166.68,
     "rec": "11-3-0",
     "rank": 1,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 133.49,
+    "proj": 133.47,
     "pts": 113.28,
     "rec": "5-9-0",
     "rank": 11,
@@ -80,7 +80,7 @@
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 128.92,
+    "proj": 129.01,
     "pts": 102.98,
     "rec": "2-12-0",
     "rank": 12,
@@ -92,7 +92,7 @@
    "a": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 140.17,
+    "proj": 140.08,
     "pts": 98.98,
     "rec": "8-6-0",
     "rank": 4,
@@ -101,7 +101,7 @@
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 158.78,
+    "proj": 159.48,
     "pts": 109.48,
     "rec": "10-4-0",
     "rank": 2,
@@ -122,7 +122,7 @@
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 132.86,
+    "proj": 133.93,
     "pts": 88.9,
     "rec": "7-7-0",
     "rank": 5,
@@ -190,7 +190,7 @@
    "streak": "W-5",
    "faab": 32,
    "waiver": 7,
-   "moves": 47
+   "moves": 48
   },
   {
    "rank": 6,
@@ -277,5 +277,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-28 06:00 EST"
+ "standings_as_of": "2026-12-28 20:00 EST"
 }
