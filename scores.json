@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28 22:00 EST",
+ "as_of": "2026-12-28 23:00 EST",
  "week": 16,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -30,7 +30,7 @@
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
     "proj": 153.87,
-    "pts": 134.74,
+    "pts": 137.38,
     "rec": "7-7-0",
     "rank": 6,
     "win_prob": 0.01
@@ -39,7 +39,7 @@
     "tid": 7,
     "team": "Mean Mug-ging",
     "proj": 176.55,
-    "pts": 171.94,
+    "pts": 179.9,
     "rec": "11-3-0",
     "rank": 1,
     "win_prob": 0.99
@@ -60,7 +60,7 @@
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
     "proj": 133.47,
-    "pts": 116.98,
+    "pts": 127.48,
     "rec": "5-9-0",
     "rank": 11,
     "win_prob": 0.01
@@ -93,19 +93,19 @@
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
     "proj": 140.08,
-    "pts": 103.48,
+    "pts": 104.08,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.04
+    "win_prob": 0.01
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
     "proj": 159.43,
-    "pts": 128.58,
+    "pts": 131.98,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.96
+    "win_prob": 0.99
    },
    "status": "in_progress"
   },
@@ -121,9 +121,9 @@
    },
    "b": {
     "tid": 10,
-    "team": "Bucky Begins",
+    "team": "Gotham's Downsfall",
     "proj": 133.89,
-    "pts": 102.3,
+    "pts": 109.2,
     "rec": "7-7-0",
     "rank": 5,
     "win_prob": 0.99
@@ -183,7 +183,7 @@
   {
    "rank": 5,
    "tid": 10,
-   "team": "Bucky Begins",
+   "team": "Gotham's Downsfall",
    "rec": "7-7-0",
    "pf": 2009.42,
    "pa": 1906.0,
@@ -277,5 +277,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-28 22:00 EST"
+ "standings_as_of": "2026-12-28 23:00 EST"
 }
