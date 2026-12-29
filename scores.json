@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28 20:00 EST",
+ "as_of": "2026-12-28 21:00 EST",
  "week": 16,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -29,8 +29,8 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 153.95,
-    "pts": 122.38,
+    "proj": 153.87,
+    "pts": 126.74,
     "rec": "7-7-0",
     "rank": 6,
     "win_prob": 0.01
@@ -39,7 +39,7 @@
     "tid": 7,
     "team": "Mean Mug-ging",
     "proj": 176.55,
-    "pts": 166.68,
+    "pts": 167.72,
     "rec": "11-3-0",
     "rank": 1,
     "win_prob": 0.99
@@ -54,7 +54,7 @@
     "pts": 140.16,
     "rec": "6-8-0",
     "rank": 8,
-    "win_prob": 0.93
+    "win_prob": 0.98
    },
    "b": {
     "tid": 6,
@@ -63,7 +63,7 @@
     "pts": 113.28,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.07
+    "win_prob": 0.02
    },
    "status": "in_progress"
   },
@@ -93,19 +93,19 @@
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
     "proj": 140.08,
-    "pts": 98.98,
+    "pts": 100.48,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.19
+    "win_prob": 0.17
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 159.48,
-    "pts": 109.48,
+    "proj": 159.43,
+    "pts": 112.58,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.81
+    "win_prob": 0.83
    },
    "status": "in_progress"
   },
@@ -117,16 +117,16 @@
     "pts": 87.16,
     "rec": "10-4-0",
     "rank": 3,
-    "win_prob": 0.03
+    "win_prob": 0.01
    },
    "b": {
     "tid": 10,
     "team": "Bucky Begins",
-    "proj": 133.93,
-    "pts": 88.9,
+    "proj": 133.89,
+    "pts": 99.5,
     "rec": "7-7-0",
     "rank": 5,
-    "win_prob": 0.97
+    "win_prob": 0.99
    },
    "status": "in_progress"
   }
@@ -277,5 +277,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-28 20:00 EST"
+ "standings_as_of": "2026-12-28 21:00 EST"
 }
