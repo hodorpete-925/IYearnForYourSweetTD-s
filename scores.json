@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29 06:00 EST",
+ "as_of": "2026-12-31 06:00 EST",
  "week": 17,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,20 +8,20 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 134.66,
+    "proj": 163.09,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.53
+    "win_prob": 0.69
    },
    "b": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 130.77,
+    "proj": 138.13,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.47
+    "win_prob": 0.31
    },
    "status": "in_progress"
   },
@@ -29,20 +29,20 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 141.81,
+    "proj": 140.95,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 8,
-    "win_prob": 0.57
+    "win_prob": 0.45
    },
    "b": {
     "tid": 4,
     "team": "Kowboy Hippie",
-    "proj": 133.4,
+    "proj": 147.54,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 7,
-    "win_prob": 0.43
+    "win_prob": 0.55
    },
    "status": "in_progress"
   },
@@ -50,20 +50,20 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 122.93,
+    "proj": 124.69,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.62
+    "win_prob": 0.65
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 111.6,
+    "proj": 109.28,
     "pts": 0.0,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.38
+    "win_prob": 0.35
    },
    "status": "in_progress"
   },
@@ -71,20 +71,20 @@
    "a": {
     "tid": 7,
     "team": "Mean Mug-ging",
-    "proj": 176.64,
+    "proj": 177.12,
     "pts": 0.0,
     "rec": "11-3-0",
     "rank": 1,
-    "win_prob": 0.65
+    "win_prob": 0.61
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 154.54,
+    "proj": 159.74,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.35
+    "win_prob": 0.39
    },
    "status": "in_progress"
   }
@@ -98,9 +98,9 @@
    "pf": 2360.72,
    "pa": 1906.94,
    "streak": "L-1",
-   "faab": 14,
+   "faab": 9,
    "waiver": 11,
-   "moves": 32
+   "moves": 34
   },
   {
    "rank": 2,
@@ -110,9 +110,9 @@
    "pf": 2254.74,
    "pa": 1875.32,
    "streak": "L-1",
-   "faab": 10,
+   "faab": 5,
    "waiver": 10,
-   "moves": 26
+   "moves": 28
   },
   {
    "rank": 3,
@@ -134,9 +134,9 @@
    "pf": 1936.94,
    "pa": 1900.58,
    "streak": "W-2",
-   "faab": 39,
+   "faab": 0,
    "waiver": 8,
-   "moves": 27
+   "moves": 29
   },
   {
    "rank": 5,
@@ -160,7 +160,7 @@
    "streak": "W-1",
    "faab": 0,
    "waiver": 6,
-   "moves": 77
+   "moves": 81
   },
   {
    "rank": 7,
@@ -172,7 +172,7 @@
    "streak": "W-1",
    "faab": 0,
    "waiver": 12,
-   "moves": 43
+   "moves": 44
   },
   {
    "rank": 8,
@@ -182,9 +182,9 @@
    "pf": 1957.92,
    "pa": 1971.14,
    "streak": "W-1",
-   "faab": 24,
+   "faab": 0,
    "waiver": 5,
-   "moves": 25
+   "moves": 26
   },
   {
    "rank": 9,
@@ -218,9 +218,9 @@
    "pf": 1700.34,
    "pa": 1930.22,
    "streak": "W-1",
-   "faab": 21,
+   "faab": 7,
    "waiver": 2,
-   "moves": 30
+   "moves": 31
   },
   {
    "rank": 12,
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-29 06:00 EST"
+ "standings_as_of": "2026-12-31 06:00 EST"
 }
