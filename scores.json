@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01 00:00 EST",
+ "as_of": "2027-01-01 06:00 EST",
  "week": 17,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,7 +8,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 164.26,
+    "proj": 164.22,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
@@ -29,7 +29,7 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 137.18,
+    "proj": 137.19,
     "pts": 19.4,
     "rec": "6-8-0",
     "rank": 8,
@@ -38,7 +38,7 @@
    "b": {
     "tid": 4,
     "team": "Kowboy Hippie",
-    "proj": 147.03,
+    "proj": 146.97,
     "pts": 14.1,
     "rec": "7-7-0",
     "rank": 7,
@@ -50,7 +50,7 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 130.03,
+    "proj": 129.91,
     "pts": 6.7,
     "rec": "5-9-0",
     "rank": 11,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 115.17,
+    "proj": 115.24,
     "pts": 3.6,
     "rec": "2-12-0",
     "rank": 12,
@@ -80,7 +80,7 @@
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 143.73,
+    "proj": 143.65,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 2,
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2027-01-01 00:00 EST"
+ "standings_as_of": "2027-01-01 06:00 EST"
 }
