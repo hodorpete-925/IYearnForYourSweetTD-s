@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31 06:00 EST",
+ "as_of": "2026-12-31 20:00 EST",
  "week": 17,
  "status": "upcoming",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,7 +8,7 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 163.09,
+    "proj": 162.9,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
@@ -17,7 +17,7 @@
    "b": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 138.13,
+    "proj": 138.31,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
@@ -29,7 +29,7 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 140.95,
+    "proj": 141.68,
     "pts": 0.0,
     "rec": "6-8-0",
     "rank": 8,
@@ -38,7 +38,7 @@
    "b": {
     "tid": 4,
     "team": "Kowboy Hippie",
-    "proj": 147.54,
+    "proj": 147.9,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 7,
@@ -50,7 +50,7 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 124.69,
+    "proj": 124.83,
     "pts": 0.0,
     "rec": "5-9-0",
     "rank": 11,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 109.28,
+    "proj": 109.24,
     "pts": 0.0,
     "rec": "2-12-0",
     "rank": 12,
@@ -71,20 +71,20 @@
    "a": {
     "tid": 7,
     "team": "Mean Mug-ging",
-    "proj": 177.12,
+    "proj": 178.48,
     "pts": 0.0,
     "rec": "11-3-0",
     "rank": 1,
-    "win_prob": 0.61
+    "win_prob": 0.73
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 159.74,
+    "proj": 143.92,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.39
+    "win_prob": 0.27
    },
    "status": "in_progress"
   }
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-31 06:00 EST"
+ "standings_as_of": "2026-12-31 20:00 EST"
 }
