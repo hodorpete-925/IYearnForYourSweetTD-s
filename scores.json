@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31 23:00 EST",
+ "as_of": "2027-01-01 00:00 EST",
  "week": 17,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -30,10 +30,10 @@
     "tid": 3,
     "team": "Dreorge Bledsoe",
     "proj": 137.18,
-    "pts": 15.4,
+    "pts": 19.4,
     "rec": "6-8-0",
     "rank": 8,
-    "win_prob": 0.43
+    "win_prob": 0.46
    },
    "b": {
     "tid": 4,
@@ -42,7 +42,7 @@
     "pts": 14.1,
     "rec": "7-7-0",
     "rank": 7,
-    "win_prob": 0.57
+    "win_prob": 0.54
    },
    "status": "in_progress"
   },
@@ -50,20 +50,20 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 129.91,
+    "proj": 130.03,
     "pts": 6.7,
     "rec": "5-9-0",
     "rank": 11,
-    "win_prob": 0.67
+    "win_prob": 0.64
    },
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 115.24,
-    "pts": 1.4,
+    "proj": 115.17,
+    "pts": 3.6,
     "rec": "2-12-0",
     "rank": 12,
-    "win_prob": 0.33
+    "win_prob": 0.36
    },
    "status": "in_progress"
   },
@@ -72,19 +72,19 @@
     "tid": 7,
     "team": "Mean Mug-ging",
     "proj": 178.56,
-    "pts": 50.96,
+    "pts": 83.1,
     "rec": "11-3-0",
     "rank": 1,
-    "win_prob": 0.8
+    "win_prob": 0.92
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 143.65,
+    "proj": 143.73,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.2
+    "win_prob": 0.08
    },
    "status": "in_progress"
   }
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2026-12-31 23:00 EST"
+ "standings_as_of": "2027-01-01 00:00 EST"
 }
