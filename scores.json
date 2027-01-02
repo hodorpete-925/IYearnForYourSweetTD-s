@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01 06:00 EST",
+ "as_of": "2027-01-02 10:36 EST",
  "week": 17,
  "status": "in_progress",
  "source": "Yahoo Fantasy Sports API (pull_yahoo_week.py)",
@@ -8,20 +8,20 @@
    "a": {
     "tid": 2,
     "team": "Briguy’s Strange Boutte",
-    "proj": 164.22,
+    "proj": 163.05,
     "pts": 0.0,
     "rec": "7-7-0",
     "rank": 6,
-    "win_prob": 0.7
+    "win_prob": 0.68
    },
    "b": {
     "tid": 5,
     "team": "High Priest Gabagool 🤌🏻",
-    "proj": 138.17,
+    "proj": 138.82,
     "pts": 0.0,
     "rec": "8-6-0",
     "rank": 4,
-    "win_prob": 0.3
+    "win_prob": 0.32
    },
    "status": "in_progress"
   },
@@ -29,20 +29,20 @@
    "a": {
     "tid": 3,
     "team": "Dreorge Bledsoe",
-    "proj": 137.19,
+    "proj": 137.57,
     "pts": 19.4,
     "rec": "6-8-0",
     "rank": 8,
-    "win_prob": 0.46
+    "win_prob": 0.47
    },
    "b": {
     "tid": 4,
     "team": "Kowboy Hippie",
-    "proj": 146.97,
+    "proj": 146.96,
     "pts": 14.1,
     "rec": "7-7-0",
     "rank": 7,
-    "win_prob": 0.54
+    "win_prob": 0.53
    },
    "status": "in_progress"
   },
@@ -50,7 +50,7 @@
    "a": {
     "tid": 6,
     "team": "ROOTIN' TUTEN' COWBOY",
-    "proj": 129.91,
+    "proj": 129.65,
     "pts": 6.7,
     "rec": "5-9-0",
     "rank": 11,
@@ -59,7 +59,7 @@
    "b": {
     "tid": 12,
     "team": "The Worst Team in the League",
-    "proj": 115.24,
+    "proj": 115.07,
     "pts": 3.6,
     "rec": "2-12-0",
     "rank": 12,
@@ -71,20 +71,20 @@
    "a": {
     "tid": 7,
     "team": "Mean Mug-ging",
-    "proj": 178.56,
+    "proj": 174.14,
     "pts": 83.1,
     "rec": "11-3-0",
     "rank": 1,
-    "win_prob": 0.92
+    "win_prob": 0.93
    },
    "b": {
     "tid": 11,
     "team": "CeeDeez nuts",
-    "proj": 143.65,
+    "proj": 134.82,
     "pts": 0.0,
     "rec": "10-4-0",
     "rank": 2,
-    "win_prob": 0.08
+    "win_prob": 0.07
    },
    "status": "in_progress"
   }
@@ -98,9 +98,9 @@
    "pf": 2360.72,
    "pa": 1906.94,
    "streak": "L-1",
-   "faab": 9,
+   "faab": 1,
    "waiver": 11,
-   "moves": 34
+   "moves": 35
   },
   {
    "rank": 2,
@@ -112,7 +112,7 @@
    "streak": "L-1",
    "faab": 5,
    "waiver": 10,
-   "moves": 28
+   "moves": 30
   },
   {
    "rank": 3,
@@ -160,7 +160,7 @@
    "streak": "W-1",
    "faab": 0,
    "waiver": 6,
-   "moves": 81
+   "moves": 82
   },
   {
    "rank": 7,
@@ -196,7 +196,7 @@
    "streak": "L-2",
    "faab": 0,
    "waiver": 4,
-   "moves": 42
+   "moves": 43
   },
   {
    "rank": 10,
@@ -235,5 +235,5 @@
    "moves": 24
   }
  ],
- "standings_as_of": "2027-01-01 06:00 EST"
+ "standings_as_of": "2027-01-02 10:36 EST"
 }
